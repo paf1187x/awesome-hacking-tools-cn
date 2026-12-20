@@ -77,6 +77,12 @@
 
 `安全研究工具` `渗透工具` `渗透测试` `破甲` `红队` `网络安全` `红蓝对抗` `护网` `漏洞挖掘` `内网渗透` `提权` `Web 安全` `开源安全工具` `靶场`
 
+## 相关导航
+
+- [awesome-ai-jailbreak-guide](https://github.com/paf1187x/awesome-ai-jailbreak-guide) — AI 越狱与破甲研究指南
+- [awesome-hacking-tools-cn](https://github.com/paf1187x/awesome-hacking-tools-cn) — 国内常用安全研究与渗透工具导航
+- [个人主页](https://github.com/paf1187x) · [导航站](https://paf1187x.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
